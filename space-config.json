@@ -3,5 +3,5 @@
   "appOpen": true,
   "interstitial": true,
   "rewarded": true,
-  "interstitialInterval": 500
+  "interstitialInterval": 8
 }
