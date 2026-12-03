@@ -1,7 +1,7 @@
 {
   "adsEnabled": true,
   "appOpen": false,
-  "interstitial": false,
+  "interstitial": true,
   "rewarded": true,
-  "interstitialInterval": 800
+  "interstitialInterval": 10
 }
